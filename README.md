@@ -3,8 +3,10 @@
 
 | Item | Notes |
 | ----------- | ----------- |
-| [Unorthodox Roasters coffee: Wee Stoater](https://www.unorthodoxroasters.co.uk/product-page/wee-stoater) | Espresso or french press grind |
-| [Unorthdox Roasters coffee: Neon](https://www.unorthodoxroasters.co.uk/product-page/neon-ipa) | Espresso or french press grind |
+| [Hazelnut Praline matcha](https://www.birdandblendtea.com/products/hazelnut-praline-matcha-tea) | not authentic in the slightest, but I love it |
+| [Snow Angel matcha](https://www.birdandblendtea.com/products/snow-angel-coconut-chocolate-matcha-tea) | not authentic in the slightest, but I love it |
+| [Matsu matcha](https://ippodotea.com/products/new-years-matcha-2027-matsu-no-kotobuki-20g-box) | Takes a while to arrive, but I'm very happy to wait - it's excellent quality |
+| [Shokei matcha](https://ippodotea.com/products/new-years-matcha-2027-shokei-20g-box) | Takes a while to arrive, but I'm very happy to wait - it's excellent quality |
 | ['Planning for Burial' band t-shirt](https://nowflensing.com/collections/planning-for-burial/products/planning-for-burial-amplifier-worship-pt-iii-shirt) | Medium or Large |
 | [Battery energy drink, blueberry flavour](https://norwegianfoodstore.com/en-gb/products/battery-blueberry-energy-drink-0-5-liter) | even just one can of this would be amazing tbh |
 | [Iyoshi Cola syrup](https://shop.iyoshicola.com/collections/syrup/products/%E3%82%AF%E3%83%A9%E3%83%95%E3%83%88%E3%82%B3%E3%83%BC%E3%83%A9-%E9%AD%94%E6%B3%95%E3%81%AE%E3%82%B7%E3%83%AD%E3%83%83%E3%83%97-l%E3%82%B5%E3%82%A4%E3%82%BA-720ml) | Need to use translate, page is in Japanese |
@@ -22,7 +24,6 @@
 | [Coconut Grove scented candle](https://www.lily-flame.co.uk/item/38/ScentedCandleTins/Coconut-Grove-Scented-Candle.html) |
 | [Coffee Galore scented candle](https://www.lily-flame.co.uk/item/39/ScentedCandleTins/Coffee-Galore-Scented-Candle.html) |
 | [Vault City gift voucher](https://vaultcity.co.uk/pages/vault-city-gift-vouchers) | I mostly drink sour beers, I don't drink stouts or IPAs much |
-| [text](url) | description |
 | [This Too Shall Pass bath bomb](https://www.lush.com/uk/en/p/this-too-shall-pass-bath-bomb) | |
 | [Intergalactic bubble bar](https://www.lush.com/uk/en/p/intergalactic-bubble-bar) | |
 | [Sticky Dates shower gel](https://www.lush.com/uk/en/p/sticky-dates-shower-gel) | |
@@ -38,6 +39,8 @@
 | [Stardew Valley tshirt](https://www.fangamer.eu/collections/stardew-valley/products/stardew-valley-shirt) | Medium or Large (unisex) |
 | [Criminally Cute Mascot sticker set](https://www.fangamer.eu/collections/ace-attorney/products/ace-attorney-sticker-set-mascots) |  |
 | [Barbed-Headed Attorney tshirt](https://www.fangamer.eu/collections/ace-attorney/products/ace-attorney-barbed-headed-attorney) | Medium or Large (unisex) |
+| [Unorthodox Roasters coffee: Wee Stoater](https://www.unorthodoxroasters.co.uk/product-page/wee-stoater) | Espresso or french press grind |
+| [Unorthdox Roasters coffee: Neon](https://www.unorthodoxroasters.co.uk/product-page/neon-ipa) | Espresso or french press grind |
 | [Winsor and Newton inks (set 1)](https://www.cassart.co.uk/winsor-newton-william-collection-ink-pack-of-8-14ml--c/)|  |
 | [Winsor and Newton inks (set 2)](https://www.cassart.co.uk/winsor-newton-henry-collection-ink-pack-of-8-14ml--c/) |  |
 | [Winsor and Newton gold ink](https://www.cassart.co.uk/winsor-newton-ink-14ml-gold--c/) |  |
